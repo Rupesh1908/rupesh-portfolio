@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Uppuleti Rupesh — 3D DevOps Engineer Portfolio</title>
+  <meta name="description" content="Interactive 3D portfolio of Uppuleti Rupesh, a DevOps Engineer specializing in AWS, Jenkins CI/CD, Docker, Kubernetes, Linux, Python, and Bash automation." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230d1117'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='monospace' font-weight='700' font-size='28' fill='%23f59e0b'%3EUR%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=2" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#top" class="brand" id="brand-home">
+        <span class="brand-mark">UR</span>
+        <span>Uppuleti Rupesh</span>
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Primary navigation">
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#terminal" class="nav-link">Terminal</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="btn-print" type="button" title="Print resume view" aria-label="Print resume view">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 9V2h12v7"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+        </button>
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle color theme"></button>
+        <button class="icon-btn mobile-menu-btn" id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section with Interactive 3D Infrastructure Cluster -->
+    <section class="hero">
+      <div class="container hero-layout">
+        <div class="hero-copy">
+          <div class="hero-role">DevOps Engineer · Tirupati, India</div>
+          <h1 class="hero-title">Uppuleti<br />Rupesh</h1>
+          <p class="hero-subtitle">AWS · CI/CD · Linux · Docker · Python &amp; Bash</p>
+          <p class="hero-desc">
+            DevOps Engineer with a B.Tech in Computer Science &amp; Engineering (AI/ML) and hands-on experience
+            across Linux administration, shell scripting, Jenkins CI/CD, Maven automation, AWS core services,
+            and containerization—focused on release velocity, reliability, scalability, and security.
+          </p>
+
+          <div class="hero-ctas">
+            <a href="#projects" class="btn btn-primary" id="cta-projects">
+              Explore Pipelines
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a href="#terminal" class="btn btn-secondary" id="cta-terminal">Open Terminal</a>
+          </div>
+
+          <div class="hero-links">
+            <a href="https://github.com/Rupesh1908" target="_blank" rel="noopener noreferrer" id="link-github">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.11.79-.25.79-.55v-2.16c-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.16 1.18a10.95 10.95 0 0 1 5.76 0c2.19-1.49 3.16-1.18 3.16-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.55A11.5 11.5 0 0 0 12 .5Z"/></svg>
+              github.com/Rupesh1908
+            </a>
+            <a href="https://linkedin.com/in/rupesh-uppuleti-650b09420" target="_blank" rel="noopener noreferrer" id="link-linkedin">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"/></svg>
+              LinkedIn Profile
+            </a>
+          </div>
+
+          <div class="hero-metrics">
+            <div>
+              <div class="metric-value">7.68 / 10</div>
+              <div class="metric-label">B.Tech CSE (AI &amp; ML) CGPA</div>
+            </div>
+            <div>
+              <div class="metric-value">3 Projects</div>
+              <div class="metric-label">CI/CD, DevSecOps &amp; AWS S3</div>
+            </div>
+            <div>
+              <div class="metric-value">June 2026</div>
+              <div class="metric-label">Trainee @ PySpiders DevOps</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-stage" aria-label="Interactive 3D DevOps Infrastructure Sculpture">
+          <div class="stage-hud-top">
+            <span class="stage-caption">Drag to orbit · Click any node</span>
+            <div class="stage-controls">
+              <button class="stage-ctrl-btn is-active" id="ctrl-orbit" type="button">Orbit: On</button>
+              <button class="stage-ctrl-btn" id="ctrl-zoom-in" type="button" aria-label="Zoom in">+</button>
+              <button class="stage-ctrl-btn" id="ctrl-zoom-out" type="button" aria-label="Zoom out">−</button>
+              <button class="stage-ctrl-btn" id="ctrl-reset" type="button">Reset</button>
+            </div>
+          </div>
+
+          <canvas id="hero-canvas"></canvas>
+
+          <div class="node-inspector" id="node-inspector">
+            <div>
+              <div class="node-inspector-title">
+                <span id="insp-title">Amazon Web Services (AWS)</span>
+                <span class="node-inspector-tag" id="insp-tag">Cloud Infrastructure</span>
+              </div>
+              <div class="node-inspector-body" id="insp-body"></div>
+              <div class="node-inspector-chips" id="insp-chips"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects & Interactive 3D Pipeline Simulator -->
+    <section class="section section-divider" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-eyebrow">01 · Featured Engineering</div>
+          <h2 class="section-title">CI/CD &amp; Cloud Projects</h2>
+          <p class="section-desc">
+            Hover cards for 3D depth tilt, or click any project to load its architecture into the interactive
+            3D pipeline simulator below and trace every stage from source checkout to cloud deployment.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <div class="tilt-perspective reveal">
+            <article class="project-card is-selected" data-pipeline="web-app" id="proj-web-app">
+              <div class="project-top">
+                <span class="project-index">01 / PIPELINE</span>
+                <a class="project-link-icon" href="https://github.com/Rupesh1908/web-app" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+              </div>
+              <h3 class="project-title">CI/CD Automated Deployment of a Web Application</h3>
+              <ul class="project-bullets">
+                <li>Wrote a declarative Jenkinsfile with stages for checkout, dependencies, build, and automated deployment.</li>
+                <li>Integrated GitHub webhooks to trigger builds on every commit for rapid continuous integration feedback.</li>
+                <li>Automated deployment to AWS EC2 over SSH with basic rollback and build-status notifications.</li>
+              </ul>
+              <div class="project-stack">
+                <span class="stack-tag">Jenkins</span>
+                <span class="stack-tag">GitHub</span>
+                <span class="stack-tag">AWS EC2</span>
+                <span class="stack-tag">Linux</span>
+                <span class="stack-tag">SSH</span>
+              </div>
+            </article>
+          </div>
+
+          <div class="tilt-perspective reveal">
+            <article class="project-card" data-pipeline="zomato" id="proj-zomato">
+              <div class="project-top">
+                <span class="project-index">02 / DEVSECOPS</span>
+                <a class="project-link-icon" href="https://github.com/Rupesh1908/zomato-project1" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+              </div>
+              <h3 class="project-title">CI/CD Pipeline for a Containerized React Application</h3>
+              <ul class="project-bullets">
+                <li>Built a Jenkins CI/CD pipeline on AWS EC2 automating build and deploy for a React-based Zomato clone.</li>
+                <li>Added OWASP Dependency-Check and Trivy scans to catch dependency and container image vulnerabilities.</li>
+                <li>Containerized the application with Docker and deployed cleanly onto EC2.</li>
+              </ul>
+              <div class="project-stack">
+                <span class="stack-tag">Jenkins</span>
+                <span class="stack-tag">Docker</span>
+                <span class="stack-tag">SonarQube</span>
+                <span class="stack-tag">OWASP</span>
+                <span class="stack-tag">Trivy</span>
+                <span class="stack-tag">EC2</span>
+              </div>
+            </article>
+          </div>
+
+          <div class="tilt-perspective reveal">
+            <article class="project-card" data-pipeline="s3-static" id="proj-s3">
+              <div class="project-top">
+                <span class="project-index">03 / CLOUD</span>
+                <span class="project-link-icon">AWS S3</span>
+              </div>
+              <h3 class="project-title">Static Website Hosting on AWS</h3>
+              <ul class="project-bullets">
+                <li>Deployed a static HTML/CSS site on Amazon S3 with static website hosting, index, and error documents.</li>
+                <li>Wrote a bucket policy granting public read-only access while restricting write and delete actions.</li>
+                <li>Managed AWS access via IAM users and permissions following the principle of least privilege.</li>
+              </ul>
+              <div class="project-stack">
+                <span class="stack-tag">Amazon S3</span>
+                <span class="stack-tag">AWS EC2</span>
+                <span class="stack-tag">IAM</span>
+                <span class="stack-tag">HTML/CSS</span>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- 3D Pipeline Stage Simulator -->
+        <div class="pipeline-panel reveal" id="pipeline-simulator">
+          <div class="pipeline-toolbar">
+            <div class="pipeline-tabs" role="tablist" aria-label="Select project pipeline">
+              <button class="pipe-tab is-active" type="button" data-pipe="web-app" id="tab-web-app">Web App CI/CD</button>
+              <button class="pipe-tab" type="button" data-pipe="zomato" id="tab-zomato">React + DevSecOps</button>
+              <button class="pipe-tab" type="button" data-pipe="s3-static" id="tab-s3">AWS S3 Hosting</button>
+            </div>
+            <button class="btn btn-primary btn-sm" type="button" id="btn-run-pipeline">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+              Simulate Pipeline
+            </button>
+          </div>
+
+          <div class="pipeline-scene-wrap">
+            <div class="pipeline-3d-track" id="pipeline-track"></div>
+          </div>
+
+          <pre class="pipeline-console" id="pipeline-console" aria-live="polite"></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3D Technical Skills Sphere & Structured Matrix -->
+    <section class="section section-divider" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-eyebrow">02 · Capabilities</div>
+          <h2 class="section-title">Interactive 3D Tech Stack</h2>
+          <p class="section-desc">
+            Spin the 3D Fibonacci sphere, filter by domain, and select any technology node to see how it is
+            applied across Rupesh’s pipelines, cloud infrastructure, and DevOps training.
+          </p>
+        </div>
+
+        <div class="skills-layout">
+          <div class="sphere-card reveal">
+            <div class="sphere-filters" role="group" aria-label="Filter skills by domain">
+              <button class="filter-btn is-active" type="button" data-cat="all">All</button>
+              <button class="filter-btn" type="button" data-cat="cloud">AWS &amp; Cloud</button>
+              <button class="filter-btn" type="button" data-cat="cicd">CI/CD</button>
+              <button class="filter-btn" type="button" data-cat="containers">Containers</button>
+              <button class="filter-btn" type="button" data-cat="security">Linux &amp; Sec</button>
+              <button class="filter-btn" type="button" data-cat="scripting">Scripting</button>
+            </div>
+
+            <div class="sphere-stage">
+              <canvas id="skill-sphere" aria-label="Draggable 3D skill sphere"></canvas>
+            </div>
+
+            <div class="skill-detail-bar" id="skill-detail-bar">
+              <div class="skill-detail-head">
+                <span class="skill-detail-name" id="skill-detail-name">AWS EC2</span>
+                <span class="skill-detail-cat" id="skill-detail-cat">AWS &amp; Cloud</span>
+              </div>
+              <p class="skill-detail-note" id="skill-detail-note"></p>
+            </div>
+          </div>
+
+          <div class="skills-matrix reveal">
+            <div class="matrix-row">
+              <div class="matrix-label">Programming &amp; Scripting</div>
+              <div class="matrix-items">Python · Bash / Shell Scripting · Workflow Automation</div>
+            </div>
+            <div class="matrix-row">
+              <div class="matrix-label">CI/CD &amp; Build Automation</div>
+              <div class="matrix-items">Jenkins (Declarative Pipeline, Groovy) · GitHub Webhooks · Continuous Integration · Deployment Automation · Apache Maven</div>
+            </div>
+            <div class="matrix-row">
+              <div class="matrix-label">Containers &amp; Orchestration</div>
+              <div class="matrix-items">Docker · Kubernetes</div>
+            </div>
+            <div class="matrix-row">
+              <div class="matrix-label">Cloud Platforms</div>
+              <div class="matrix-items">AWS (EC2, VPC, Lambda, S3, IAM) · Cloud Computing</div>
+            </div>
+            <div class="matrix-row">
+              <div class="matrix-label">Linux, Networking &amp; Systems</div>
+              <div class="matrix-items">Linux Administration · SSH · User Permissions · VPC Networking · Security Groups</div>
+            </div>
+            <div class="matrix-row">
+              <div class="matrix-label">Security, Access &amp; DevSecOps</div>
+              <div class="matrix-items">IAM Roles &amp; Policies · S3 Bucket Policies · SonarQube · OWASP Dependency-Check · Trivy</div>
+            </div>
+            <div class="matrix-row">
+              <div class="matrix-label">Version Control, AI &amp; Tools</div>
+              <div class="matrix-items">Git · GitHub · ChatGPT &amp; Claude (research, debugging, docs) · VS Code · IDLE</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience, Education & Achievements -->
+    <section class="section section-divider" id="experience">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-eyebrow">03 · Background</div>
+          <h2 class="section-title">Experience &amp; Education</h2>
+          <p class="section-desc">
+            Hands-on DevOps traineeship grounded in computer science fundamentals, automation discipline,
+            and competitive team leadership.
+          </p>
+        </div>
+
+        <div class="journey-grid">
+          <div class="timeline reveal">
+            <article class="timeline-item">
+              <div class="timeline-meta">
+                <span class="timeline-org">PySpiders | DevOps</span>
+                <span class="timeline-date">June 2026 – Present</span>
+              </div>
+              <h3 class="timeline-title">DevOps Engineer (Trainee)</h3>
+              <ul class="timeline-bullets">
+                <li>Administered Linux (EC2) environments and automated routine tasks with shell scripts.</li>
+                <li>Configured Jenkins CI/CD pipelines with Maven for automated build, test, and deployment.</li>
+                <li>Explored AWS core services (EC2, S3, IAM) for cloud deployment and access management.</li>
+                <li>Learned to containerize applications with Docker and orchestrate containers with Kubernetes.</li>
+              </ul>
+            </article>
+
+            <article class="timeline-item">
+              <div class="timeline-meta">
+                <span class="timeline-org">Siddarth Institute of Engineering and Technology</span>
+                <span class="timeline-date">2022 – 2026</span>
+              </div>
+              <h3 class="timeline-title">B.Tech — Computer Science &amp; Engineering (AI &amp; ML)</h3>
+              <ul class="timeline-bullets">
+                <li>Graduating with a CGPA of <strong>7.68 / 10</strong>.</li>
+                <li>Built practical foundation across Linux systems, automation scripting, cloud computing, and CI/CD pipelines.</li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="highlights-col reveal">
+            <div class="info-card">
+              <div class="info-card-eyebrow">Certifications &amp; Leadership</div>
+              <h3>Continuous Learning &amp; Teamwork</h3>
+              <ul class="info-list">
+                <li><strong>NPTEL</strong> — The Joy of Computing Using Python</li>
+                <li><strong>Kabaddi Captain</strong> — Led college Kabaddi team to the finals</li>
+              </ul>
+            </div>
+
+            <div class="info-card">
+              <div class="info-card-eyebrow">Additional Workflow</div>
+              <h3>AI-Assisted Engineering &amp; Tooling</h3>
+              <p>
+                Uses <strong>ChatGPT</strong> and <strong>Claude</strong> for technical research, debugging, and pipeline documentation.
+                Daily environments include <strong>VS Code</strong> and <strong>IDLE</strong>.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive DevOps Terminal -->
+    <section class="section section-divider" id="terminal">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-eyebrow">04 · Shell Inspector</div>
+          <h2 class="section-title">Interactive Resume Terminal</h2>
+          <p class="section-desc">
+            Prefer the command line? Query Rupesh’s skills, projects, internship, or contact details directly.
+          </p>
+        </div>
+
+        <div class="terminal-shell reveal">
+          <div class="terminal-bar">
+            <div class="terminal-dots" aria-hidden="true">
+              <span class="tdot tdot-r"></span>
+              <span class="tdot tdot-y"></span>
+              <span class="tdot tdot-g"></span>
+            </div>
+            <div class="terminal-title">rupesh@devops-portfolio: ~</div>
+            <div class="terminal-quick">
+              <button class="cmd-pill" type="button" data-cmd="whoami">whoami</button>
+              <button class="cmd-pill" type="button" data-cmd="projects">projects</button>
+              <button class="cmd-pill" type="button" data-cmd="skills">skills</button>
+              <button class="cmd-pill" type="button" data-cmd="experience">experience</button>
+              <button class="cmd-pill" type="button" data-cmd="certs">certs</button>
+              <button class="cmd-pill" type="button" data-cmd="contact">contact</button>
+              <button class="cmd-pill" type="button" data-cmd="clear">clear</button>
+            </div>
+          </div>
+
+          <div class="terminal-output" id="terminal-output" aria-live="polite"></div>
+
+          <div class="terminal-input-row">
+            <span class="term-prompt">rupesh@devops:~$</span>
+            <input class="terminal-input" id="terminal-input" type="text" placeholder="Type a command (try: help)" autocomplete="off" spellcheck="false" aria-label="Terminal command input" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section section-divider" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-eyebrow">05 · Get In Touch</div>
+          <h2 class="section-title">Let’s Connect</h2>
+          <p class="section-desc">
+            Open to DevOps Engineer, Cloud Support, and SRE trainee / entry-level opportunities.
+            Reach out directly via email, phone, LinkedIn, or GitHub.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-card reveal">
+            <div class="contact-row">
+              <div>
+                <div class="contact-k">Email</div>
+                <div class="contact-v"><a href="mailto:rupeshuppuleti6@gmail.com">rupeshuppuleti6@gmail.com</a></div>
+              </div>
+              <button class="copy-btn" type="button" data-copy="rupeshuppuleti6@gmail.com">Copy</button>
+            </div>
+
+            <div class="contact-row">
+              <div>
+                <div class="contact-k">Phone</div>
+                <div class="contact-v"><a href="tel:+919160733107">+91 9160733107</a></div>
+              </div>
+              <button class="copy-btn" type="button" data-copy="+91 9160733107">Copy</button>
+            </div>
+
+            <div class="contact-row">
+              <div>
+                <div class="contact-k">GitHub</div>
+                <div class="contact-v"><a href="https://github.com/Rupesh1908" target="_blank" rel="noopener noreferrer">github.com/Rupesh1908</a></div>
+              </div>
+              <button class="copy-btn" type="button" data-copy="https://github.com/Rupesh1908">Copy</button>
+            </div>
+
+            <div class="contact-row">
+              <div>
+                <div class="contact-k">LinkedIn</div>
+                <div class="contact-v"><a href="https://linkedin.com/in/rupesh-uppuleti-650b09420" target="_blank" rel="noopener noreferrer">linkedin.com/in/rupesh-uppuleti-650b09420</a></div>
+              </div>
+              <button class="copy-btn" type="button" data-copy="https://linkedin.com/in/rupesh-uppuleti-650b09420">Copy</button>
+            </div>
+
+            <div class="contact-row">
+              <div>
+                <div class="contact-k">Location</div>
+                <div class="contact-v">Tirupati, India</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-card reveal">
+            <form class="mail-form" id="contact-form">
+              <div class="field">
+                <label for="cf-name">Your Name</label>
+                <input id="cf-name" type="text" placeholder="Jane Doe" required />
+              </div>
+              <div class="field">
+                <label for="cf-subject">Subject</label>
+                <input id="cf-subject" type="text" placeholder="DevOps Engineer Opportunity" required />
+              </div>
+              <div class="field">
+                <label for="cf-message">Message</label>
+                <textarea id="cf-message" placeholder="Hi Rupesh, we'd love to discuss a role on our infrastructure team..." required></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary" id="btn-compose">Compose Email ↗</button>
+              <p class="form-hint">Opens your default email client pre-addressed to rupeshuppuleti6@gmail.com.</p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© 2026 Uppuleti Rupesh · DevOps Engineer</span>
+      <span>Tirupati, India</span>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="scene3d.js?v=2"></script>
+  <script src="app.js?v=2"></script>
+</body>
+</html>
