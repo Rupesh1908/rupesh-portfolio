@@ -4,7 +4,7 @@ An interactive, zero-dependency **3D portfolio website** built for **Uppuleti Ru
 
 - **Live Portfolio:** https://uppuleti-rupesh.cloud.run
 - **GitHub:** https://github.com/Rupesh1908
-- **LinkedIn:** https://linkedin.com/in/rupesh-uppuleti-650b09420
+- **LinkedIn:** https://www.linkedin.com/in/rupesh-uppuleti
 
 ## Features
 

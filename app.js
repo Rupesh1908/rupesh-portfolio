@@ -199,7 +199,7 @@ Siddarth Institute of Engineering and Technology
     contact: () => `<span class="term-cyan">Email:</span>    rupeshuppuleti6@gmail.com
 <span class="term-cyan">Phone:</span>    +91 9160733107
 <span class="term-cyan">GitHub:</span>   https://github.com/Rupesh1908
-<span class="term-cyan">LinkedIn:</span> https://linkedin.com/in/rupesh-uppuleti-650b09420
+<span class="term-cyan">LinkedIn:</span> https://www.linkedin.com/in/rupesh-uppuleti
 <span class="term-cyan">Location:</span> Tirupati, India`,
     ls: () => `about/   projects/   pipeline-sim/   skills-3d/   experience/   terminal/   contact/`
   };
